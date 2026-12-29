@@ -28,8 +28,8 @@ export default function GoblinMode({ audioPlaying, audioMessage, reduceMotion, o
       <section className="goblin-hero">
         <div className="goblin-hero-copy">
           <p className="goblin-eyebrow"><span className="goblin-live-dot" /> GOBLIN EDITION · VOL. 01</p>
-          <h1>BACKEND<br />BUT MAKE IT <span>FERAL.</span></h1>
-          <p className="goblin-intro">APIs, data systems, and AI builds. Same real skills, now wearing tiny goblin shoes.</p>
+          <h1>AI ENGINEERING<br />BUT MAKE IT <span>FERAL.</span></h1>
+          <p className="goblin-intro">AI systems, data pipelines, and practical machine learning builds. Same real skills, now wearing tiny goblin shoes.</p>
           <div className="goblin-hero-actions"><a href="#goblin-skills">See the skill tree <span aria-hidden="true">↓</span></a><a href="#goblin-projects">Jump to projects <span aria-hidden="true">↘</span></a></div>
         </div>
         <div className="goblin-sticker goblin-sticker-main" aria-label="I made this for you">i made thiss<br />for yo bored ahh</div>
